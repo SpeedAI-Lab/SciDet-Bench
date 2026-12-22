@@ -1,6 +1,6 @@
 # SciDet-Bench: Benchmarking AI-Generated Text Detection in Academic Writing
 
-[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/datasets/SpeedAI-Lab/SciDet-Bench) [![ModelScope dataset](https://img.shields.io/badge/ModelScope-Dataset-3370FF)](https://www.modelscope.cn/datasets/SpeedAI-Lab/SciDet-Bench) ![arXiv coming soon](https://img.shields.io/badge/arXiv-Coming%20soon-B31B1B?logo=arxiv&logoColor=white) [![GitHub repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)](https://github.com/SpeedAI-Lab/SciDet-Bench)
+[![Hugging Face dataset](https://img.shields.io/badge/Hugging%20Face-Dataset-FFD21E?logo=huggingface&logoColor=FFD21E)](https://huggingface.co/datasets/SpeedAI-Lab/SciDet-Bench) [![ModelScope dataset](https://img.shields.io/badge/ModelScope-Dataset-3370FF)](https://www.modelscope.cn/datasets/SpeedAI-Lab/SciDet-Bench) [![arXiv:2612.35160](https://img.shields.io/badge/arXiv-2612.35160-B31B1B?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2612.35160) [![GitHub repository](https://img.shields.io/badge/GitHub-Repository-181717?logo=github&logoColor=white)](https://github.com/SpeedAI-Lab/SciDet-Bench)
 
 ## Overview
 
@@ -111,8 +111,11 @@ Recall (%). **All generations** covers all 31,997 AI generations. **Common origi
 ```bibtex
 @misc{cai2026scidetbench,
   title = {{SciDet-Bench}: Benchmarking {AI}-Generated Text Detection in Academic Writing},
-  author = {Cai, Zhixin and Feng, Zhangchi and Luo, Yangyifei and Zheng, Yaowei and Gao, Shiqi and Rong, Wenge and Zhang, Richong},
+  author = {Cai, Zhixin and Feng, Zhangchi and Luo, Yangyifei and Zheng, Yaowei and Gao, Shiqi and Rong, Wenge and Li, Jianxin and Zhang, Richong},
   year = {2026},
-  note = {Preprint}
+  eprint = {2612.35160},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CL},
+  url = {https://arxiv.org/abs/2612.35160}
 }
 ```
